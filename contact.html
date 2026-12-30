@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Chandrashekhar P Pujari | Chandu.dev</title>
+    <meta name="description" content="Contact details of Chandrashekhar P Pujari (1MV25CS405).">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+    <header class="cp-header no-print">
+        <div class="container cp-nav-bar">
+            <a href="index.html" class="cp-brand">
+                <span class="cp-logo-box">&lt;CP/&gt;</span>
+                <div>
+                    <span class="cp-brand-name">Chandu.dev</span>
+                    <span class="cp-brand-sub">Chandrashekhar P Pujari &bull; CSE</span>
+                </div>
+            </a>
+
+            <button type="button" class="cp-burger" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="primaryNav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="cp-nav" id="primaryNav" aria-label="Main Navigation">
+                <a href="index.html" class="cp-nav-link" data-nav="home">Home</a>
+                <a href="resume.html" class="cp-nav-link" data-nav="resume">Resume</a>
+                <a href="biodata.html" class="cp-nav-link" data-nav="biodata">Bio-data</a>
+                <a href="contact.html" class="cp-nav-link" data-nav="contact">Contact</a>
+                <a href="resume.html?print=1" class="cp-nav-cta">Download Resume PDF</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="cp-page-main">
+        <div class="container">
+            <div class="cp-toolbar">
+                <div>
+                    <span class="cp-eyebrow">Connect</span>
+                    <h1>Contact Information</h1>
+                    <p class="cp-lead-sm">Available for software development &amp; AI/ML internships and technical collaborations.</p>
+                </div>
+            </div>
+
+            <div class="cp-contact-layout">
+                <section class="cp-contact-cards">
+                    <article class="cp-info-card">
+                        <span>Email</span>
+                        <strong><a href="mailto:chandupujari858@gmail.com">chandupujari858@gmail.com</a></strong>
+                    </article>
+                    <article class="cp-info-card">
+                        <span>Phone</span>
+                        <strong><a href="tel:7337673770">7337673770</a></strong>
+                    </article>
+                    <article class="cp-info-card">
+                        <span>Location</span>
+                        <strong>Bengaluru, Karnataka, India</strong>
+                    </article>
+                    <article class="cp-info-card">
+                        <span>GitHub Profile</span>
+                        <strong><a href="https://github.com/chandu-dev-hub" target="_blank" rel="noopener noreferrer">https://github.com/chandu-dev-hub</a></strong>
+                    </article>
+                    <article class="cp-info-card cp-col-2">
+                        <span>LinkedIn Profile</span>
+                        <strong><a href="https://www.linkedin.com/in/chandrashekhar-pujari-09533b341" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/chandrashekhar-pujari-09533b341</a></strong>
+                    </article>
+                </section>
+
+                <section class="cp-card cp-form-card">
+                    <h2>Send a Direct Message</h2>
+                    <p class="cp-form-sub">Validates your fields with jQuery and composes a pre-filled email to <code>chandupujari858@gmail.com</code>.</p>
+
+                    <div id="contactStatus" class="cp-status-msg" hidden></div>
+
+                    <form id="contactForm" class="cp-form" novalidate>
+                        <div class="cp-field">
+                            <label for="cName">Your Name</label>
+                            <input type="text" id="cName" name="cName" placeholder="Enter your name" required>
+                            <small class="cp-err"></small>
+                        </div>
+                        <div class="cp-field">
+                            <label for="cEmail">Your Email</label>
+                            <input type="email" id="cEmail" name="cEmail" placeholder="name@example.com" required>
+                            <small class="cp-err"></small>
+                        </div>
+                        <div class="cp-field">
+                            <label for="cMessage">Message</label>
+                            <textarea id="cMessage" name="cMessage" rows="4" placeholder="Write your message..." required></textarea>
+                            <small class="cp-err"></small>
+                        </div>
+                        <button type="submit" class="btn btn-mint">Compose Email Message &rarr;</button>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="cp-footer no-print">
+        <div class="container cp-footer-inner">
+            <div><strong>Chandrashekhar P Pujari</strong> &mdash; Engineering Systems, Intelligent Models &amp; Web Apps.</div>
+            <div class="cp-footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>&copy; <span class="js-current-year">2026</span> Chandrashekhar P Pujari.</div>
+        </div>
+    </footer>
+
+    <button type="button" id="scrollTopBtn" class="cp-scroll-top no-print" aria-label="Scroll to top">&uarr;</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
